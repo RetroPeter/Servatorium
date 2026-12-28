@@ -1,0 +1,603 @@
+{
+  "@@locale": "de",
+  "cancel": "Abbrechen",
+  "ok": "OK",
+  "remove": "Entfernen",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "myServers": "Meine Server",
+  "noServers": "Noch keine NAS eingerichtet",
+  "noServersText": "Füge deine Synology mit Adresse und Konto hinzu.",
+  "addServer": "Server hinzufügen",
+  "addAnother": "Weiteren Server hinzufügen",
+  "ownNetwork": "Eigenes Netz · unverschlüsselt (http)",
+  "encrypted": "Verschlüsselt (https)",
+  "credentialsStay": "Zugangsdaten bleiben nur auf diesem Gerät.",
+  "removeServerTitle": "{name} entfernen?",
+  "@removeServerTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "removeServerText": "Adresse, Konto und Passwort werden von diesem Gerät gelöscht. An der NAS ändert sich nichts.",
+  "address": "Adresse",
+  "account": "Benutzername",
+  "password": "Passwort",
+  "otp": "Zwei-Faktor-Code",
+  "otpHelp": "Der Code wird nur einmal gebraucht. Danach kennt DSM diese App als Gerät.",
+  "connect": "Prüfen und verbinden",
+  "connectSubtitle": "NAS hinzufügen · Synology DSM",
+  "savedAfterLogin": "Gespeichert wird erst nach erfolgreicher Anmeldung",
+  "tabDevice": "Gerät",
+  "tabStorage": "Speicher",
+  "tabServices": "Dienste",
+  "tabLogs": "Protokolle",
+  "allGood": "In Ordnung",
+  "healthy": "Gesund",
+  "problem": "Problem",
+  "running": "Betrieb",
+  "runningSince": "{days, plural, =0{Betrieb · seit heute} =1{Betrieb · seit 1 Tag} other{Betrieb · seit {days} Tagen}}",
+  "@runningSince": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "network": "Netzwerk",
+  "diskSemantics": "{name}, {temp} Grad, {state}",
+  "@diskSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "temp": {
+        "type": "int"
+      },
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "volume": "Volume {number}",
+  "@volume": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "nearlyFull": "Fast voll",
+  "freeOf": "{free} frei von {total}",
+  "@freeOf": {
+    "placeholders": {
+      "free": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "cpu": "CPU",
+  "ram": "RAM",
+  "temperature": "Temperatur",
+  "containers": "Container",
+  "containersRunning": "{count} laufen",
+  "@containersRunning": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "containersSummary": "{on} laufen · {off} gestoppt",
+  "@containersSummary": {
+    "placeholders": {
+      "on": {
+        "type": "int"
+      },
+      "off": {
+        "type": "int"
+      }
+    }
+  },
+  "tasks": "Aufgaben",
+  "users": "Benutzer",
+  "activeSummary": "{on} aktiv · {off} deaktiviert",
+  "@activeSummary": {
+    "placeholders": {
+      "on": {
+        "type": "int"
+      },
+      "off": {
+        "type": "int"
+      }
+    }
+  },
+  "restart": "Neustart",
+  "shutdown": "Herunterfahren",
+  "smartTest": "S.M.A.R.T.-Test",
+  "restartTitle": "{name} neu starten?",
+  "@restartTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "restartText": "Laufende Dienste und Container werden beendet. Der Neustart dauert einige Minuten.",
+  "restartYes": "Neu starten",
+  "restartSent": "Neustart ausgelöst. Die NAS ist einige Minuten nicht erreichbar.",
+  "shutdownTitle": "{name} herunterfahren?",
+  "@shutdownTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "shutdownText": "Danach lässt sie sich nur am Gerät oder per Wake on LAN wieder einschalten.",
+  "shutdownSent": "Herunterfahren ausgelöst.",
+  "diagnosis": "Diagnose",
+  "diagnosisText": "Die letzten Antworten der NAS, zum Weitergeben bei Fehlern. Seriennummern, Netzadressen und Kennungen sind unkenntlich, vom Protokoll stehen nur drei Einträge ohne Wortlaut drin. Namen von Containern, Benutzern, Aufgaben, Freigaben und Paketen stehen im Text.",
+  "drives": "Laufwerke",
+  "drivesHealthy": "{ok} von {all} gesund",
+  "@drivesHealthy": {
+    "placeholders": {
+      "ok": {
+        "type": "int"
+      },
+      "all": {
+        "type": "int"
+      }
+    }
+  },
+  "drive": "Laufwerk {slot}",
+  "@drive": {
+    "placeholders": {
+      "slot": {
+        "type": "int"
+      }
+    }
+  },
+  "model": "Modell",
+  "size": "Größe",
+  "state": "Zustand",
+  "smartState": "S.M.A.R.T.-Status",
+  "noDrives": "Keine Laufwerke gemeldet",
+  "projects": "Projekte",
+  "projectsSummary": "{on} läuft · {off} gestoppt",
+  "@projectsSummary": {
+    "placeholders": {
+      "on": {
+        "type": "int"
+      },
+      "off": {
+        "type": "int"
+      }
+    }
+  },
+  "projectContainers": "{count} Container",
+  "@projectContainers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "logTime": "Zeit",
+  "logLevel": "Stufe",
+  "logType": "Art",
+  "logWho": "Von",
+  "logText": "Meldung",
+  "levelInfo": "Info",
+  "levelWarning": "Warnung",
+  "levelError": "Fehler",
+  "noSelection": "Links etwas auswählen",
+  "stateRunning": "Läuft",
+  "stateStopped": "Gestoppt",
+  "start": "Starten",
+  "stop": "Stoppen",
+  "containerNote": "Stoppen und Starten wirken sofort auf der NAS. Der Zustand wird danach neu abgefragt.",
+  "noContainerManager": "Container Manager ist nicht installiert",
+  "noEntries": "Keine Einträge",
+  "active": "Aktiv",
+  "disabled": "Deaktiviert",
+  "tasksNote": "Aufgaben werden hier nur angezeigt. Ändern und Ausführen bleibt in DSM.",
+  "usersNote": "Benutzer werden hier nur angezeigt. Anlegen und Ändern bleibt in DSM.",
+  "logsAll": "Alle",
+  "logsWarnings": "Warnungen",
+  "logsErrors": "Fehler",
+  "logsNone": "Keine {kind} unter den neuesten {count}",
+  "@logsNone": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errNetwork": "Keine Verbindung",
+  "errCredentials": "Benutzername oder Passwort ist falsch.",
+  "errAccountDisabled": "Das Konto ist deaktiviert.",
+  "errForbidden": "Dem Konto fehlt das Recht dafür. Es muss in DSM zur Gruppe der Administratoren gehören.",
+  "errOtpRequired": "DSM verlangt einen Zwei-Faktor-Code.",
+  "errOtpEnforced": "Für dieses Konto verlangt DSM die Zwei-Faktor-Anmeldung. Sie muss zuerst in DSM eingerichtet werden.",
+  "errOtpWrong": "Der Zwei-Faktor-Code ist falsch oder abgelaufen.",
+  "errBlocked": "DSM hat diese Verbindung nach zu vielen Versuchen gesperrt.",
+  "errPasswordExpired": "Das Passwort ist abgelaufen und muss in DSM geändert werden.",
+  "errInvalidUrl": "Das ist keine gültige Adresse.",
+  "errHttpsRequired": "Außerhalb des eigenen Netzes geht nur https.",
+  "errCertificate": "Das Zertifikat der NAS ist nicht vertrauenswürdig (selbst ausgestellt, abgelaufen oder für einen anderen Namen). Die App weicht nicht auf http aus.",
+  "errWrongServer": "Unter dieser Adresse antwortet keine Synology NAS. Fehlt der Port (meist 5001 für https, 5000 für http)?",
+  "errNotSupported": "Diese NAS bietet die Funktion nicht an.",
+  "errRefused": "Die NAS hat den Befehl abgelehnt. Oft läuft noch eine virtuelle Maschine oder eine Aufgabe.",
+  "errUnknown": "Fehler: {code}",
+  "@errUnknown": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "errUnexpected": "Unerwartete Antwort der NAS: {detail}",
+  "@errUnexpected": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "m2": "Im Gerät · M.2-Steckplätze",
+  "system": "System",
+  "serial": "Seriennummer",
+  "dsmVersion": "DSM",
+  "uptime": "Laufzeit",
+  "uptimeValue": "{days} Tage {hours} Std.",
+  "@uptimeValue": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "systemTime": "Uhrzeit der NAS",
+  "processor": "Prozessor",
+  "activity": "Auslastung",
+  "cpuUser": "Benutzer",
+  "cpuSystem": "System",
+  "cpuOther": "Sonstige",
+  "loadAverage": "Last 1 · 5 · 15 min",
+  "loadNow": "Last {value}",
+  "@loadNow": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "memory": "Arbeitsspeicher",
+  "installed": "Eingebaut",
+  "used": "Belegt",
+  "memoryFree": "Frei",
+  "memoryCached": "Zwischenspeicher",
+  "swap": "Auslagerung",
+  "status": "Status",
+  "alarm": "Alarm",
+  "alarmOff": "aus",
+  "tempWarning": "Temperaturwarnung",
+  "linkOn": "verbunden",
+  "linkOff": "getrennt",
+  "empty": "leer",
+  "bayPosition": "Sitzt in Schacht {slot}",
+  "@bayPosition": {
+    "placeholders": {
+      "slot": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyBay": "Schacht {slot}, leer",
+  "@emptyBay": {
+    "placeholders": {
+      "slot": {
+        "type": "int"
+      }
+    }
+  },
+  "vendor": "Hersteller",
+  "firmware": "Firmware",
+  "connection": "Anschluss",
+  "location": "Einbauort",
+  "usage": "Verwendung",
+  "remainLife": "Restlebensdauer",
+  "unc": "Nicht korrigierbare Fehler",
+  "read": "Lesen",
+  "write": "Schreiben",
+  "notPossible": "nicht möglich",
+  "pool": "Speicherpool {number}",
+  "@pool": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "raid": "RAID-Typ",
+  "capacity": "Kapazität",
+  "lastScrub": "Letzte Datenbereinigung",
+  "drivesIntact": "{ok} von {all} intakt",
+  "@drivesIntact": {
+    "placeholders": {
+      "ok": {
+        "type": "int"
+      },
+      "all": {
+        "type": "int"
+      }
+    }
+  },
+  "fileSystem": "Dateisystem",
+  "path": "Pfad",
+  "onPool": "Liegt auf",
+  "yes": "ja",
+  "no": "nein",
+  "cache": "SSD-Cache",
+  "forVolume": "Beschleunigt",
+  "mode": "Modus",
+  "cacheReadWrite": "Lesen und Schreiben",
+  "cacheReadOnly": "Nur Lesen",
+  "hitRate": "Trefferquote",
+  "hitRateWrite": "Trefferquote Schreiben",
+  "image": "Image",
+  "selfCheck": "Selbstprüfung",
+  "started": "Gestartet",
+  "project": "Projekt",
+  "command": "Befehl",
+  "nextRun": "Nächster Lauf: {when}",
+  "@nextRun": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "atBoot": "beim Hochfahren",
+  "logsScope": "Geladen: die neuesten {shown} von {total} Einträgen",
+  "@logsScope": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "explore": "Weitere Angaben abfragen",
+  "exploreText": "Fragt die NAS nur lesend nach Dingen, die die App noch nicht zeigt (Netzwerk, Dienste, S.M.A.R.T., Sicherungen) und hängt die Antworten an die Diagnose an. Das dauert bis zu einer halben Minute; bitte erst kopieren, wenn „Fertig“ erscheint.",
+  "exploreDone": "Fertig. Die Antworten stehen jetzt in der Diagnose.",
+  "volumeEncrypted": "Verschlüsselt",
+  "cpuType": "Typ",
+  "cores": "Kerne",
+  "clock": "Takt",
+  "firmwareDate": "Firmware vom",
+  "timeZone": "Zeitzone",
+  "ntpServer": "Zeitserver",
+  "cardSlot": "Steckplatz {slot}",
+  "@cardSlot": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "usbDevices": "USB-Geräte",
+  "operation": "Betrieb",
+  "systemState": "System",
+  "crashed": "abgestürzt",
+  "updateReady": "Update geladen",
+  "fan": "Lüfter",
+  "fanCool": "Kühlmodus",
+  "fanQuiet": "Leiser Modus",
+  "fanFull": "Volle Drehzahl",
+  "ups": "USV",
+  "upsOff": "nicht eingerichtet",
+  "upsDisconnected": "nicht verbunden",
+  "externalDrives": "Externe Datenträger",
+  "externalCount": "USB {usb} · eSATA {esata}",
+  "@externalCount": {
+    "placeholders": {
+      "usb": {
+        "type": "int"
+      },
+      "esata": {
+        "type": "int"
+      }
+    }
+  },
+  "exploreProgress": "{done} von {total} Abrufen …",
+  "@exploreProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "stateTile": "Zustand",
+  "history": "Verlauf",
+  "historySinceOpen": "seit dem Öffnen",
+  "historyQuarter": "letzte 15 min",
+  "cpuPeak": "{now} % · Spitze {peak} %",
+  "@cpuPeak": {
+    "placeholders": {
+      "now": {
+        "type": "int"
+      },
+      "peak": {
+        "type": "int"
+      }
+    }
+  },
+  "ramOf": "{percent} % von {size}",
+  "@ramOf": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "networkDown": "Netzwerk ↓",
+  "messages": "Meldungen",
+  "messagesSummary": "{errors, plural, =0{} =1{1 Fehler · } other{{errors} Fehler · }}{warnings, plural, =1{1 Warnung} other{{warnings} Warnungen}}",
+  "@messagesSummary": {
+    "placeholders": {
+      "errors": {
+        "type": "int"
+      },
+      "warnings": {
+        "type": "int"
+      }
+    }
+  },
+  "messagesNone": "keine Warnungen",
+  "securityTitle": "System und Sicherheit",
+  "dsmUpdate": "DSM-Update",
+  "updateAvailable": "verfügbar",
+  "updateNone": "keins verfügbar",
+  "securityAdvisor": "Sicherheitsberater",
+  "scanSafe": "sicher",
+  "scanRisk": "Risiko gefunden",
+  "scanOutOfDate": "veraltet",
+  "certificate": "Zertifikat",
+  "certValidTill": "gültig bis {date}",
+  "@certValidTill": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "certExpired": "abgelaufen",
+  "certBroken": "fehlerhaft",
+  "ddnsOk": "verbunden",
+  "ddnsFailed": "Fehler bei der Aktualisierung",
+  "notSetUp": "nicht eingerichtet",
+  "switchedOn": "ein",
+  "switchedOff": "aus",
+  "packages": "Pakete",
+  "shares": "Freigaben",
+  "connections": "Gerade angemeldet",
+  "connectedSince": "seit {time}",
+  "@connectedSince": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "problemWhere": "Problem · {what}",
+  "@problemWhere": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "unavailable": "nicht abrufbar",
+  "smartTitle": "S.M.A.R.T.",
+  "powerOnHours": "Betriebsstunden",
+  "hoursValue": "{hours} h",
+  "@hoursValue": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "lastTest": "Letzter Test",
+  "noTestYet": "noch keiner",
+  "testPassed": "In Ordnung",
+  "testRunning": "Test läuft",
+  "testRemain": "Test läuft · noch {percent} %",
+  "@testRemain": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "startQuickTest": "Schnelltest starten",
+  "quickTestTitle": "Schnelltest an {name} starten?",
+  "@quickTestTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "quickTestText": "Das Laufwerk prüft sich etwa eine Minute lang selbst. Daten bleiben unverändert, die NAS läuft normal weiter.",
+  "quickTestYes": "Starten",
+  "quickTestStarted": "Schnelltest gestartet",
+  "smartValues": "Einzelwerte",
+  "showAllValues": "Alle {count} Werte zeigen",
+  "@showAllValues": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "showLess": "Weniger zeigen",
+  "packagesState": "{running} laufen · {stopped} gestoppt",
+  "@packagesState": {
+    "placeholders": {
+      "running": {
+        "type": "int"
+      },
+      "stopped": {
+        "type": "int"
+      }
+    }
+  },
+  "packageUpdates": "Paket-Updates",
+  "packageUpdatesAvailable": "{count} verfügbar",
+  "@packageUpdatesAvailable": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "packagesNote": "Pakete werden hier nur angezeigt. Installieren, Aktualisieren und Starten bleibt im Paket-Zentrum.",
+  "packageUpdateTo": "Update auf {version}",
+  "@packageUpdateTo": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "packageUpdatesShort": "{count, plural, =1{1 Update} other{{count} Updates}}",
+  "@packageUpdatesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}
